@@ -1,6 +1,7 @@
-def main():
-    print("Hello from github!")
+def addition(a, b):
+    addition = a + b
+    print(addition)
+    
+    
 
-
-if __name__ == "__main__":
-    main()
+addition(4, 5)
